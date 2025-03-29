@@ -20,7 +20,7 @@ endif**
 
 where Cond : is condition in javascript syntax. Replace value by variable found in DataBoard : 
 
-e.g data > 1 && machin < 2
+e.g : data > 1 && machin < 2
 
 Affect (data,10)
 Affect (machin,20)
