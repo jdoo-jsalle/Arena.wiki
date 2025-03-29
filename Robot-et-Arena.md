@@ -1,7 +1,7 @@
 ## Commands list for a robot program : 
 
-**Affect (prop, value)**
-Affect for the robot the value to prop.
+**Affect (key, value)**
+Affect for the robot the "value" to variable "key".
 Store it in DataBoard
 
 **Avancer (Args,Args)**
@@ -12,7 +12,7 @@ Value possible
  - Rand[x] => give value -X to X
  - JS:"Clause" => Clause is javascript affectation : e.g : depla*-1 => replace depla found in DataBoard.
 
-**if (cond) 
+**If (cond) 
     Listinstruction
 else
     Listinstruction
