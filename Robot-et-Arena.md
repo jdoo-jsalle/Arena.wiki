@@ -12,13 +12,13 @@ Value possible
  - Rand[x] => give value -X to X
  - JS:<Clause> => Clause is javascript affectation : depla*-1 => replace depla found in DataBoard.
 
-**if (cond) **
-    **Listinstruction**
-**else**
-    **Listinstruction**
-**endif**
+**if (cond) 
+    Listinstruction
+else
+    Listinstruction
+endif**
 
-Cond : is condition in javascript syntax. Replace value by variable found in DataBoard : 
+where Cond : is condition in javascript syntax. Replace value by variable found in DataBoard : 
 
 e.g data > 1 && machin < 2
 
