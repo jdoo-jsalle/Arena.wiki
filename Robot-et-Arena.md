@@ -10,7 +10,7 @@ Value possible
  - integer
  - $<data> => get value from dataBoard.
  - Rand[x] => give value -X to X
- - JS:"Clause" => Clause is javascript affectation : depla*-1 => replace depla found in DataBoard.
+ - JS:"Clause" => Clause is javascript affectation : e.g : depla*-1 => replace depla found in DataBoard.
 
 **if (cond) 
     Listinstruction
