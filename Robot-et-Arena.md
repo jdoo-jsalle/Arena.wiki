@@ -5,8 +5,8 @@ Affect for the robot the "value" to variable "key".
 Store it in DataBoard
 
 **Avancer (args, args)**
-first arg for X et second for Y
-Value possible 
+first arg for X et second for Y,
+with value possible 
  - integer
  - $<data> => get value from dataBoard.
  - Rand[x] => give integer value in  -X to X
