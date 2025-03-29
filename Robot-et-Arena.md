@@ -1,1 +1,36 @@
 Commands list for a robot program : 
+
+**Affect (prop, value)**
+Affect for the robot the value to prop.
+Store it in DataBoard
+
+**Avancer (Args,Args)**
+first arg for X et second for Y
+Value possible 
+ - integer
+ - $<data> => get value from dataBoard.
+ - Rand[x] => give value -X to X
+ - JS:<Clause> => Clause is javascript affectation : depla*-1 => replace depla found in DataBoard.
+
+**if (cond) **
+    **Listinstruction**
+**else**
+    **Listinstruction**
+**endif**
+
+Cond : is condition in javascript syntax. Replace value by variable found in DataBoard : 
+
+e.g data > 1 && machin < 2
+
+Affect (data,10)
+Affect (machin,20)
+
+decode condition : 10 > && 20 < 2 => condition is false. 
+
+
+
+
+
+
+
+
