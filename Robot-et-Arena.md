@@ -27,6 +27,10 @@ e.g : data > 1 && machin < 2
 
 decode condition : 10 > 1 && 20 < 2 => condition is false. 
 
+## Tir (arg1, arg2)
+
+fire a ball in direction : arg1, arg2
+
 
 
 
