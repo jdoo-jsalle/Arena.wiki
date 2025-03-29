@@ -1,4 +1,4 @@
-## # Commands list for a robot program : 
+## Commands list for a robot program : 
 
 **Affect (prop, value)**
 Affect for the robot the value to prop.
