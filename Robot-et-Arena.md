@@ -4,7 +4,7 @@
 Affect for the robot the "value" to variable "key".
 Store it in DataBoard
 
-**Avancer (Args,Args)**
+**Avancer (args, args)**
 first arg for X et second for Y
 Value possible 
  - integer
