@@ -9,7 +9,7 @@ first arg for X et second for Y
 Value possible 
  - integer
  - $<data> => get value from dataBoard.
- - Rand[x] => give value -X to X
+ - Rand[x] => give integer value in  -X to X
  - JS:"Clause" => Clause is javascript affectation : e.g : depla*-1 => replace depla found in DataBoard.
 
 **If (cond) 
