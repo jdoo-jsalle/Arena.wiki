@@ -25,7 +25,7 @@ e.g : data > 1 && machin < 2
 - Affect (data,10)
 - Affect (machin,20)
 
-decode condition : 10 > && 20 < 2 => condition is false. 
+decode condition : 10 > 1 && 20 < 2 => condition is false. 
 
 
 
