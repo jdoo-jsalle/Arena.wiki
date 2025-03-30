@@ -35,3 +35,24 @@ Dommage infligé :
 - MI : - 200
 - TC : - 20
 - TR : - 20
+
+## Programme proposé : 
+
+### - HORACE ALPHA
+- pas de secours : FR
+1 : FT
+2 : TT si oui MI, sinon PS
+3 : TT si oui MI, sinon FT
+4 : TT si oui TR, sinon AL
+5 : AL
+6 : FT
+7 : TT si oui TC, sinon FT
+8 : TT si oui FT, sinon PS
+9 : AL
+10 : TT si oui MI, sinon PS
+- consomation : 52 à 76 points/tour
+- redoutable en terrain difficile (indice 2 à 5)
+
+- BERSEK ONE
+- pas de secours : PS
+1 : PS
