@@ -31,6 +31,10 @@ decode condition : 10 > 1 && 20 < 2 => condition is false.
 
 fire a ball in direction : arg1, arg2
 
+## Invisible ()
+
+- Put the robot invisible
+- Robot lost invisibility when is done a movement.
 
 
 
